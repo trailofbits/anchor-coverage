@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- Relicense as MIT or Apache-2.0
+
 ## 0.3.1
 
 - Don't warn about tarballs that have already been unpacked ([#150](https://github.com/trailofbits/anchor-coverage/pull/150))
